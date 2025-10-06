@@ -9,3 +9,9 @@ Az alkalmazás a vicceket és a vicc kategóriákat MariaDB vagy MySQL adatbázi
 
 **FONTOS**: A fejlesztők az alkalmazást a PHP 8.2 verzióra írták
 
+Az adatbázis hozzáférés beállításához az alábbi környezeti változók használhatók
+- DB_HOST
+- DB_USER
+- DB_PASS
+- DB_NAME
+Vagy szükség esetén az index.php állomány 3-6 sorát is lehet módosítani.
