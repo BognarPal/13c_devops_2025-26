@@ -7,3 +7,5 @@ Az alkalmazás egy *index.php* állományból áll.
 
 Az alkalmazás a vicceket és a vicc kategóriákat MariaDB vagy MySQL adatbázisból olvassa. Az adatbázis létrehozásához szükséges script: *create-db.sql*.
 
+**FONTOS**: A fejlesztők az alkalmazást a PHP 8.2 verzióra írták
+
