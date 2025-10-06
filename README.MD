@@ -14,4 +14,5 @@ Az adatbázis hozzáférés beállításához az alábbi környezeti változók 
 - DB_USER
 - DB_PASS
 - DB_NAME
+
 Vagy szükség esetén az index.php állomány 3-6 sorát is lehet módosítani.
